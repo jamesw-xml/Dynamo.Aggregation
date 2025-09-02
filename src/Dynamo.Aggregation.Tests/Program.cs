@@ -39,4 +39,5 @@ Console.WriteLine($"Order {aggregateId} confirmed: {agg.Confirmed}");
 static void ApplyEvents(IEventStore eventStore, IAggregate aggregate)
 {
     eventStore.AppendAsync<OrderState>(aggregate.UncommittedEvents).GetAwaiter().GetResult();
+    aggregate.ClearUncommittedEvents();
 }

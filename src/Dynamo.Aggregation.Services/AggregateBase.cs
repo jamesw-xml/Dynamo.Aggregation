@@ -13,6 +13,8 @@ public class AggregateBase : IAggregate
     public IDictionary<Type, Action<Event>> Handlers => _handlers;
     public IEnumerable<Event> UncommittedEvents => _uncommittedEvents.AsReadOnly();
 
+    public void ClearUncommittedEvents() => _uncommittedEvents.Clear();
+
     private void ApplyInternal(Event e)
     {
         SetAggregateId(e.AggregateId);

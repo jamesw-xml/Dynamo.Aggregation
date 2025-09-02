@@ -18,7 +18,7 @@ namespace Dynamo.Aggregation.Services;
 
 public class EventStore : IEventStore
 {
-    private readonly IAmazonDynamoDB _dynamoDb;
+    protected readonly IAmazonDynamoDB _dynamoDb;
     private readonly IDictionary<Type, string> _eventTypeToTableName;
     private readonly JsonSerializerOptions _jsonOptions;
     public EventStore(IAmazonDynamoDB dynamoDb, IDictionary<Type, string> eventTypeToTableName)
@@ -125,7 +125,7 @@ public class EventStore : IEventStore
 
     }
 
-    private Event DeserializeEvent(Dictionary<string, AttributeValue> item)
+    protected Event DeserializeEvent(Dictionary<string, AttributeValue> item)
     {
         var doc = Document.FromAttributeMap(item);
         var json = doc.ToJson();

@@ -8,4 +8,5 @@ public interface IAggregate
     public long Version { get; }
     public IDictionary<Type, Action<Event>> Handlers { get; }
     public IEnumerable<Event> UncommittedEvents { get; }
+    void ClearUncommittedEvents();
 }

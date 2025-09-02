@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dynamo.Aggregation.Contract
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dynamo.Aggregation.Services", "Dynamo.Aggregation.Services\Dynamo.Aggregation.Services.csproj", "{4E65331C-35C3-4E8F-8DEE-71BE8B2EEB57}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dynamo.Aggregation.Tests.Internal", "Dynamo.Aggregation.Tests.Internal\Dynamo.Aggregation.Tests.Internal.csproj", "{6EEF3F85-5905-4E58-9721-055DCD6DBC8C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{4E65331C-35C3-4E8F-8DEE-71BE8B2EEB57}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4E65331C-35C3-4E8F-8DEE-71BE8B2EEB57}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E65331C-35C3-4E8F-8DEE-71BE8B2EEB57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EEF3F85-5905-4E58-9721-055DCD6DBC8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EEF3F85-5905-4E58-9721-055DCD6DBC8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EEF3F85-5905-4E58-9721-055DCD6DBC8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EEF3F85-5905-4E58-9721-055DCD6DBC8C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
